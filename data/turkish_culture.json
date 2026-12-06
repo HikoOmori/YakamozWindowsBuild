@@ -1,0 +1,56 @@
+[
+  {
+    "ifade": "Bugünün işini yarına bırakma",
+    "tur": "atasözü",
+    "anlam": "Yapılması gereken işi ertelememek gerekir.",
+    "konular": ["erteleme", "zaman", "çalışma", "planlama", "disiplin"],
+    "uygunluk": "İşlerin ertelenmesi veya zaman yönetimi konuşuluyorsa uygundur.",
+    "ornek": "İşlerini küçük parçalara bölüp bugünün işini yarına bırakmadan başlayabilirsin.",
+    "yanlis_kullanim": "Her zaman ve her konuda öğüt gibi eklenmemelidir."
+  },
+  {
+    "ifade": "Damlaya damlaya göl olur",
+    "tur": "atasözü",
+    "anlam": "Küçük birikimler zamanla büyük sonuçlar doğurur.",
+    "konular": ["birikim", "para", "emek", "sabır", "gelişim"],
+    "uygunluk": "Küçük adımların veya birikimlerin değeri konuşuluyorsa uygundur.",
+    "ornek": "Her gün kısa bir tekrar yapmak küçük görünse de damlaya damlaya göl olur.",
+    "yanlis_kullanim": "Ani ve tek seferlik başarıları açıklamak için kullanılmamalıdır."
+  },
+  {
+    "ifade": "İğneyle kuyu kazmak",
+    "tur": "deyim",
+    "anlam": "Çok zor ve sabır isteyen bir işle uğraşmak.",
+    "konular": ["zorluk", "sabır", "emek", "araştırma", "proje"],
+    "uygunluk": "Uzun süren ve yoğun emek isteyen çalışmalar konuşuluyorsa uygundur.",
+    "ornek": "Bu kadar dağınık veriyi düzenlemek iğneyle kuyu kazmak gibi görünebilir.",
+    "yanlis_kullanim": "Kolay ve hızlı tamamlanan işler için kullanılmamalıdır."
+  },
+  {
+    "ifade": "Etekleri tutuşmak",
+    "tur": "deyim",
+    "anlam": "Büyük bir telaşa kapılmak.",
+    "konular": ["telaş", "kaygı", "stres", "sınav", "son teslim"],
+    "uygunluk": "Yaklaşan bir son tarih veya yoğun telaş anlatılıyorsa uygundur.",
+    "ornek": "Son geceye bırakınca etekleri tutuştu; oysa çalışma planı yapabilirdi.",
+    "yanlis_kullanim": "Sakin ve planlı bir durumu anlatmak için kullanılmamalıdır."
+  },
+  {
+    "ifade": "Gözden geçirmek",
+    "tur": "deyim",
+    "anlam": "Bir şeyi yeniden incelemek ve değerlendirmek.",
+    "konular": ["inceleme", "düzeltme", "kontrol", "rapor", "proje"],
+    "uygunluk": "Metin, plan veya proje kontrolü konuşuluyorsa uygundur.",
+    "ornek": "Raporu göndermeden önce kaynakçayı gözden geçirelim.",
+    "yanlis_kullanim": "İlk kez yapılan bir eylemi anlatmak için kullanılmamalıdır."
+  },
+  {
+    "ifade": "Göz boyamak",
+    "tur": "deyim",
+    "anlam": "Bir şeyi olduğundan iyi göstermeye çalışmak.",
+    "konular": ["gösteriş", "kalite", "aldatma", "sunum", "değerlendirme"],
+    "uygunluk": "Görünüş ile gerçek kalite arasındaki fark tartışılıyorsa uygundur.",
+    "ornek": "Sadece renkleri değiştirmek, eksik işlevleri gizleyerek göz boyamak olur.",
+    "yanlis_kullanim": "Başarılı ve gerçek bir iyileştirmeyi küçümsemek için kullanılmamalıdır."
+  }
+]
