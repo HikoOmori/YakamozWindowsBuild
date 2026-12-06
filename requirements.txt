@@ -1,0 +1,11 @@
+# YAKAMOZ — Edebi Türkçe Agent Platformu bağımlılıkları
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+requests>=2.31
+beautifulsoup4>=4.12
+PySide6>=6.8
+Markdown>=3.6
+
+# Masaüstü uygulaması sistem bilgileri için psutil'i kullanır.
+psutil>=5.9
