@@ -1,0 +1,40 @@
+# --- Sanal ortam (asla paylaşma, herkes kendisi kurar) ---
+venv/
+.build-venv/
+.venv/
+env/
+
+# --- Python bytecode ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# --- Ortam değişkenleri / sırlar ---
+.env
+.env.local
+
+# --- Kullanıcı verileri (konuşma geçmişleri — gizli) ---
+UserData/*.json
+!UserData/.gitkeep
+
+# --- Yerel yapılandırma (model adı makineye özel olabilir) ---
+# Not: yakamoz.config.json paylaşılabilir (model adı boş gelir).
+#      Kendi modelini saklamak istersen aşağıdaki satırı aç:
+# yakamoz.config.json
+
+# --- Editör / işletim sistemi ---
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# --- Eski denemeler (paylaşmak istemezsen) ---
+# OldWorkingFiles/
+
+# --- Loglar ---
+*.log
+
+# --- Derlenmiş masaüstü çıktıları ---
+output/
